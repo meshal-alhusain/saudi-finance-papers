@@ -1,0 +1,88 @@
+299 weeks, 2020-07-05 to 2026-03-22
+              effect_pct     low    high      p
+pre_ramadan       17.123  13.357  21.013  0.000
+ramadan_1_20       1.930  -1.865   5.871  0.322
+ramadan_last      35.118  28.357  42.234  0.000
+eid_fitr         -23.346 -28.451 -17.876  0.000
+pre_adha          14.927   8.154  22.123  0.000
+eid_adha         -25.077 -31.135 -18.486  0.000
+payday            36.571  33.859  39.338  0.000
+after_payday      15.489  13.093  17.937  0.000
+national_day       1.873  -1.504   5.367  0.280
+R2 0.94 DW 1.72
+HAC 4 {'pre_ramadan': 0.0, 'ramadan_1_20': 0.3494, 'ramadan_last': 0.0, 'eid_fitr': 0.0, 'pre_adha': 0.0, 'eid_adha': 0.0}
+HAC 13 {'pre_ramadan': 0.0, 'ramadan_1_20': 0.2822, 'ramadan_last': 0.0, 'eid_fitr': 0.0, 'pre_adha': 0.0, 'eid_adha': 0.0}
+net Ramadan season 7.5 net Hajj season -4.7
+season weeks per window {'pre_ramadan': 18, 'ramadan_1_20': 23, 'ramadan_last': 13, 'eid_fitr': 11, 'pre_adha': 12, 'eid_adha': 11}
+harmonics 1 {'pre_ramadan': 17.5, 'ramadan_1_20': 1.9, 'ramadan_last': 34.7, 'eid_fitr': -23.8, 'pre_adha': 14.8, 'eid_adha': -25.0}
+harmonics 3 {'pre_ramadan': 16.5, 'ramadan_1_20': 1.0, 'ramadan_last': 33.8, 'eid_fitr': -24.2, 'pre_adha': 15.4, 'eid_adha': -25.0}
+harmonics 4 {'pre_ramadan': 15.2, 'ramadan_1_20': 0.9, 'ramadan_last': 35.1, 'eid_fitr': -22.9, 'pre_adha': 14.7, 'eid_adha': -24.8}
+from 2022 {'pre_ramadan': 16.6, 'ramadan_1_20': 2.1, 'ramadan_last': 35.6, 'eid_fitr': -23.7, 'pre_adha': 20.9, 'eid_adha': -21.2}
+              2021  2022  2023  2024  2025  2026
+pre_ramadan   16.7  18.2  17.1  16.2  16.8  17.0
+ramadan_1_20   2.3   2.9   2.2   2.1   0.6   1.0
+ramadan_last  35.9  34.3  35.2  37.0  31.4  35.4
+eid_fitr     -23.6 -22.0 -23.6 -23.8 -21.6 -25.4
+pre_adha      16.7  13.0  14.9  12.3  15.6  14.8
+eid_adha     -22.4 -26.3 -25.8 -23.5 -27.0 -25.1
+placebo: true R2 0.9397 best placebo 0.896 n 42 without windows 0.8597
+                                   share_2024  pre_ramadan  ramadan_1_20  ramadan_last  eid_fitr  pre_adha  eid_adha
+Other                                    16.3         25.3           2.7          34.4     -31.4      18.4     -24.8
+Beverage and Food                        15.3         30.3          -1.0           7.8     -20.1      10.8     -13.0
+Restaurants & Café                       14.4          9.2         -28.9           6.0      17.5       9.0      -0.6
+Miscellaneous Goods and Services         12.2         11.9          -0.9          40.2     -35.1      17.8     -31.7
+Clothing and Footwear                     6.9         48.6          90.2         300.9     -25.4      94.3     -19.5
+Gas Stations                              6.8          2.7          -9.9          -3.0      -8.2       2.1     -10.7
+Health                                    6.2         -0.6          -3.4           9.2     -45.5       5.4     -39.5
+Transportation                            5.7          2.9           6.8           7.3     -59.3       2.2     -53.8
+Construction & Building Materials         2.7          9.5         -18.1         -29.0     -64.3     -10.5     -51.8
+Furniture                                 2.4         39.9           7.7          37.5     -54.3      13.2     -38.6
+Hotels                                    2.3         25.0          20.6          65.0      35.3     -14.7      -9.1
+Recreation and Culture                    2.2         10.4          -1.9          58.3      -6.9      28.2     -15.8
+Jewelry                                   2.0         -0.6          14.8         187.1     -20.8      38.6     -11.0
+Electronic & Electric Devices             1.7         14.7         -12.0         -15.3     -57.1      -0.3     -42.2
+Education                                 1.5         -7.4         -20.9         -78.3     -92.7     -14.9     -96.8
+Telecommunication                         0.9         13.3          15.2          37.4     -36.2      16.2     -37.9
+Public Utilities                          0.6         12.4          -1.8          -0.4     -37.7       7.9     -30.9
+                                   pre_ramadan  ramadan_1_20  ramadan_last  eid_fitr  pre_adha  eid_adha
+Beverage and Food                        0.000         0.608         0.014     0.000     0.000     0.000
+Clothing and Footwear                    0.000         0.000         0.000     0.000     0.000     0.000
+Construction & Building Materials        0.003         0.000         0.000     0.000     0.002     0.000
+Education                                0.714         0.082         0.000     0.000     0.546     0.000
+Electronic & Electric Devices            0.004         0.004         0.001     0.000     0.952     0.000
+Furniture                                0.000         0.090         0.000     0.000     0.010     0.000
+Gas Stations                             0.423         0.002         0.414     0.037     0.603     0.006
+Health                                   0.773         0.137         0.000     0.000     0.023     0.000
+Hotels                                   0.001         0.053         0.000     0.000     0.001     0.305
+Jewelry                                  0.902         0.056         0.000     0.002     0.000     0.249
+Miscellaneous Goods and Services         0.000         0.780         0.000     0.000     0.000     0.000
+Other                                    0.000         0.261         0.000     0.000     0.000     0.000
+Public Utilities                         0.038         0.741         0.947     0.000     0.079     0.000
+Recreation and Culture                   0.000         0.470         0.000     0.043     0.001     0.006
+Restaurants & Café                       0.002         0.000         0.101     0.000     0.000     0.829
+Telecommunication                        0.008         0.010         0.000     0.000     0.037     0.000
+Transportation                           0.207         0.126         0.208     0.000     0.465     0.000
+model  both  gregorian  hijri  last_year  trend
+h                                              
+1      4.95       6.96   4.92       8.65   7.03
+4      4.94       6.99   4.86       7.95   7.18
+13     4.83       6.76   4.87       8.17   7.32
+Hijri-season weeks only
+model  both  gregorian  hijri  last_year  trend
+h                                              
+1      5.23      12.91   5.21      18.43  13.30
+4      5.30      11.76   5.18      16.92  12.59
+13     5.43      12.12   5.61      16.91  13.64
+other weeks
+model  both  gregorian  hijri  last_year  trend
+h                                              
+1      4.86       5.05   4.83       5.52   5.02
+4      4.83       5.46   4.76       5.08   5.44
+13     4.64       5.05   4.63       5.38   5.30
+test weeks 169 season weeks 41
+1 greg-hijri (2.0369316636318744, 0.0014351091428677072) greg-both (2.0099070864799025, 0.0014158165403926537) last_year-hijri (3.7292305087079085, 0.0007042327710553737)
+   by year {2023: {'both': 5.28, 'gregorian': 6.64, 'hijri': 5.27, 'last_year': 8.62, 'trend': 6.74}, 2024: {'both': 4.72, 'gregorian': 7.35, 'hijri': 4.65, 'last_year': 8.77, 'trend': 7.22}, 2025: {'both': 5.1, 'gregorian': 6.71, 'hijri': 5.09, 'last_year': 7.3, 'trend': 6.86}, 2026: {'both': 3.81, 'gregorian': 7.77, 'hijri': 3.82, 'last_year': 14.15, 'trend': 8.24}}
+4 greg-hijri (2.1279629587278985, 0.00036831310600414665) greg-both (2.048957605448291, 0.0004460603257991973) last_year-hijri (3.090886687356493, 0.0014805408255334554)
+   by year {2023: {'both': 5.32, 'gregorian': 7.05, 'hijri': 5.07, 'last_year': 7.83, 'trend': 7.07}, 2024: {'both': 4.63, 'gregorian': 6.92, 'hijri': 4.59, 'last_year': 7.76, 'trend': 6.95}, 2025: {'both': 5.13, 'gregorian': 6.88, 'hijri': 5.17, 'last_year': 6.93, 'trend': 7.2}, 2026: {'both': 3.8, 'gregorian': 7.5, 'hijri': 3.79, 'last_year': 13.76, 'trend': 8.52}}
+13 greg-hijri (1.8986022497815234, 0.00045582056407319295) greg-both (1.9308212333480304, 0.0004731241612791537) last_year-hijri (3.307415303558605, 0.00046854371134603733)
+   by year {2023: {'both': 4.8, 'gregorian': 6.16, 'hijri': 4.6, 'last_year': 8.33, 'trend': 6.73}, 2024: {'both': 4.54, 'gregorian': 6.76, 'hijri': 4.6, 'last_year': 8.02, 'trend': 7.12}, 2025: {'both': 5.25, 'gregorian': 7.03, 'hijri': 5.35, 'last_year': 7.11, 'trend': 7.49}, 2026: {'both': 4.46, 'gregorian': 8.27, 'hijri': 5.08, 'last_year': 12.77, 'trend': 10.13}}

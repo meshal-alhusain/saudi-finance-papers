@@ -1,0 +1,61 @@
+<h1>What a flat rate costs: effective annual rates on fixed instalment financing in Saudi Arabia</h1>
+<p class="by">{{AUTHOR}}<br>BSc Finance and Banking student, Dar Al Uloom University, Riyadh<br>Working paper, December 2026. Not peer reviewed.</p>
+<div class="abs"><p><b>Abstract.</b> A flat rate charges profit on the original amount for the whole term, although the customer repays part of that amount every month. This paper computes what flat quotes cost under the annual percentage rate (APR) formula that the Saudi Central Bank (SAMA) requires. A 3% flat rate costs 5.63% a year over 12 months, 5.83% over 36 months, 5.79% over 60 months and 5.09% over 300 months. The common shortcut of multiplying the monthly rate by 12 gives 5.64% at 60 months, which is 0.15 points below the APR. The ratio of cost to quote rises and then falls with the term, so one flat rate has different costs at different terms. An administrative fee of 0.5% adds 0.99 points to the APR at 12 months and 0.22 points at 60 months. The paper gives the flat quotes that cost the same at each term, and a pencil rule with its error.</p>
+<p><b>Keywords:</b> flat rate, annual percentage rate, consumer finance, disclosure, Saudi Arabia</p></div>
+
+<h2>1. Introduction</h2>
+<p>Two offers can carry the same flat rate and have different costs. They can also carry different flat rates and have the same cost. A customer who compares the quotes alone cannot see this.</p>
+<p>The gap between quoted and true instalment rates is an old subject. Jennings (1966) showed that the effective rate can approach twice the quoted rate. Later work studied how people judge the cost. Stango and Zinman (2009, 2011) found that most consumers underestimate the interest rate when they see only the payment, the principal and the maturity. Yard (2004) found that students ranked loans by their total charge, which biased them against longer loans.</p>
+<p>In Saudi Arabia, SAMA requires lenders to disclose an APR and sets its formula. This paper asks three questions. How far is a flat quote from that APR? How does the gap change with the term and with fees? How wrong are the two shortcuts people use, which are doubling the quote and multiplying the monthly rate by 12?</p>
+<p>The mathematics is not new. The contribution is a set of tables computed on SAMA's definition, including the Saudi fee limits, with open code that reproduces every number.</p>
+
+<h2>2. The Saudi rules</h2>
+<p>SAMA's Rules Governing the Calculation of the Annual Percentage Rate (No. 45025707, October 2023) define the APR as the discount rate at which the present value of the customer's payments equals the present value of the finance received. Article 6 discounts each cash flow by (1 + X) raised to the time in years. The result is therefore a compounded, or effective, annual rate. The rules require the APR in advertising, offers, contracts and statements, rounded to two decimals.</p>
+<p>The consumer financing regulations limit fees and administrative charges to 1% of the finance amount or SAR 5,000, whichever is lower. In December 2025 the press reported a new SAMA fees guide that lowers this limit to 0.5% or SAR 2,500 for non-real-estate finance from February 2026 (Saudi Gazette, 2025). I read the guide through press coverage and not in SAMA's own text.</p>
+
+<h2>3. Method</h2>
+<p>Let <i>P</i> be the finance amount, <i>f</i> the flat annual rate, <i>n</i> the number of months and <i>F</i> a fee paid at the start. The monthly instalment is</p>
+<p class="eq">M = P (1 + f n / 12) / n</p>
+<p>The monthly rate <i>i</i> solves</p>
+<p class="eq">P − F = M [1 − (1 + i)<sup>−n</sup>] / i</p>
+<p>I report two annual figures. The nominal rate is 12<i>i</i>. The effective rate is (1 + <i>i</i>)<sup>12</sup> − 1, which matches SAMA's formula when payments are one twelfth of a year apart. The equation has no closed solution for <i>i</i>, so the code finds it numerically. A test then amortises each loan month by month and confirms that the balance ends at zero.</p>
+
+<h2>4. Results</h2>
+<p class="cap">Table 1. Cost of a 3% flat rate with no fees, percent a year</p>
+<table><thead><tr><th>Term in months</th><th>12</th><th>24</th><th>36</th><th>48</th><th>60</th><th>84</th><th>120</th><th>240</th><th>300</th></tr></thead><tbody>
+<tr><td>Monthly rate × 12</td><td>5.49</td><td>5.66</td><td>5.68</td><td>5.67</td><td>5.64</td><td>5.57</td><td>5.46</td><td>5.12</td><td>4.98</td></tr>
+<tr><td>Effective annual rate</td><td>5.63</td><td>5.81</td><td>5.83</td><td>5.82</td><td>5.79</td><td>5.72</td><td>5.60</td><td>5.24</td><td>5.09</td></tr></tbody></table>
+<figure>{{FIG1}}<p class="cap">Figure 1. One 3% flat quote, different costs by term</p></figure>
+<p>The cost of a 3% flat quote is close to double the quote, and it depends on the term. It rises to a peak at 36 months and then falls. Short loans have few payments, so the first payment arrives late relative to the term. On long loans the flat charge grows only in a straight line, while a charge at a constant monthly rate compounds, so the rate that matches it falls.</p>
+<p>The peak moves with the rate. The nominal rate peaks at 61 months for a 1% quote, 36 months for 3%, 28 months for 5% and 22 months for 8%. The ratio of nominal rate to quote at the peak falls from 1.94 to 1.84 across the same range. It stays below the limit of two that Jennings described.</p>
+<p class="cap">Table 2. Flat quotes that all cost 6% a year</p>
+<table><thead><tr><th>Term in months</th><th>6</th><th>12</th><th>24</th><th>36</th><th>48</th><th>60</th><th>84</th><th>120</th><th>240</th><th>300</th></tr></thead><tbody>
+<tr><td>Flat quote, percent</td><td>3.42</td><td>3.19</td><td>3.10</td><td>3.09</td><td>3.09</td><td>3.11</td><td>3.15</td><td>3.23</td><td>3.49</td><td>3.62</td></tr></tbody></table>
+<p>Table 2 turns the question around. A 3.62% quote over 25 years and a 3.09% quote over three years have the same annual cost. Between 24 and 84 months the equivalent quotes stay within 0.06 points of each other, so comparing flat quotes misleads little there. The error grows when one offer is very short or very long.</p>
+<p class="cap">Table 3. Effective annual rate at 3% flat with an administrative fee, percent</p>
+<table><thead><tr><th>Finance amount and term</th><th>No fee</th><th>0.5%, up to SAR 2,500</th><th>1%, up to SAR 5,000</th></tr></thead><tbody>
+<tr><td>SAR 100,000, 12 months</td><td>5.63</td><td>6.62</td><td>7.63</td></tr><tr><td>SAR 100,000, 60 months</td><td>5.79</td><td>6.01</td><td>6.23</td></tr>
+<tr><td>SAR 1,000,000, 12 months</td><td>5.63</td><td>6.13</td><td>6.62</td></tr><tr><td>SAR 1,000,000, 60 months</td><td>5.79</td><td>5.90</td><td>6.01</td></tr></tbody></table>
+<p>A fee is paid once, so its annual weight depends on how long the loan lasts. A 1% fee adds 2.00 points at 12 months and 0.44 points at 60 months. The riyal caps bind only above SAR 500,000, so they lower the cost of large loans and leave smaller loans unchanged.</p>
+
+<h2>5. How good are the shortcuts?</h2>
+<p><b>Monthly rate times 12.</b> This figure ignores compounding. At 3% flat it is 0.11 to 0.15 points below the effective rate in Table 1. At 5% flat over 60 months the gap is 0.40 points, at 9.15% against 9.55%. A calculator that uses this method will not match a disclosed Saudi APR.</p>
+<p><b>A pencil rule.</b> Dividing the yearly charge by the average balance gives 2<i>nf</i>/(<i>n</i> + 1). For quotes of 1% to 5% and the tested terms up to 60 months, this rule overstates the nominal rate by at most 0.68 points. At 3% and 12 months it gives 5.54%, against 5.49%.</p>
+<p><b>Doubling the quote.</b> Doubling 3% gives 6%, which is above every effective rate in Table 1. It is a fast upper guide when there are no fees. For quotes from 1% to 6% and terms of two to 360 months, the effective rate peaks at about 1.95 times the quote, so doubling does not understate it. Fees can push the APR above double, as Table 3 shows at 12 months.</p>
+
+<h2>6. What this means</h2>
+<p>For customers, the APR is the number to compare, and the total amount paid shows the size of the commitment. A lower APR on a longer term can still cost more riyals in total.</p>
+<p>For anyone building a calculator, the definition matters as much as the arithmetic. An earlier calculator by this author reported 5.64% for a 3% quote over 60 months. That is the nominal rate. The figure on SAMA's basis is 5.79%.</p>
+
+<h2>7. Limits</h2>
+<p>The tables assume equal monthly payments, no delay before the first payment, no balloon payment, no insurance cost and no early settlement. SAMA's formula counts actual days over 365, so a real contract can differ in the second decimal. The paper uses no market data on offers, so it says nothing about what Saudi lenders charge or what customers understand. A survey that shows customers a flat quote and asks for the APR would test the second point.</p>
+<h2>Code, data and disclosure</h2>
+<p>The code file flat_rate.py reproduces every number. It uses no personal or confidential data. The author used an AI assistant for coding, literature search and drafting, and is responsible for the content. The author received no funding. This paper is educational and is not financial or legal advice.</p>
+<h2>References</h2><div class="refs">
+<p>Jennings, R. M. (1966). Installment interest computations: True and quoted. <i>The Accounting Review</i>.</p>
+<p>Saudi Central Bank (2023). Rules Governing the Calculation of the Annual Percentage Rate (APR), No. 45025707. SAMA Rulebook. https://rulebook.sama.gov.sa/en/node/5419</p>
+<p>Saudi Central Bank. Regulations for Consumer Financing, Article 9. SAMA Rulebook. https://rulebook.sama.gov.sa/en/entiresection/5500</p>
+<p>Saudi Gazette (2025, December). Report on SAMA's fees guide. https://saudigazette.com.sa/article/657623</p>
+<p>Stango, V., &amp; Zinman, J. (2009). Exponential growth bias and household finance. <i>The Journal of Finance</i>.</p>
+<p>Stango, V., &amp; Zinman, J. (2011). Fuzzy math, disclosure regulation, and market outcomes: Evidence from Truth-in-Lending reform. <i>The Review of Financial Studies</i>.</p>
+<p>Yard, S. (2004). Consumer loans with fixed monthly payments: Information problems and solutions based on some Swedish experiences. <i>International Journal of Bank Marketing</i>.</p></div>
